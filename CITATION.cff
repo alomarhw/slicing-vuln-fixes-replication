@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the paper."
+title: "Replication package: Does Slicing Focus Vulnerability Analysis? A Negative Result on Real C/C++ Vulnerability Fixes"
+authors:
+  - family-names: Alomari
+    given-names: Hakam
+    affiliation: Miami University
+  - family-names: Xin
+    given-names: Rosie
+    affiliation: Miami University
+license: MIT
+repository-code: "https://github.com/alomarhw/slicing-vuln-fixes-replication"
