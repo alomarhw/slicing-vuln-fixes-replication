@@ -1,7 +1,7 @@
 """
 rq3_grouped_cv.py
 -----------------
-SANER revision: RQ3 sensitivity to near-duplicate leakage across folds.
+RQ3 sensitivity to near-duplicate leakage across folds.
 
 The main RQ3 run uses RepeatedStratifiedKFold (30 x 5), so functions from the
 same CVE can fall in both training and test folds. This script re-runs the

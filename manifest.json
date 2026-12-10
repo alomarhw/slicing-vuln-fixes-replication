@@ -1,5 +1,5 @@
 {
-  "paperTitle": "Scope Is Not Content: Structural Augmentation of Program Slices for Vulnerability Fix Localization",
+  "paperTitle": "Does Slicing Focus Vulnerability Analysis? A Negative Result on Real C/C++ Vulnerability Fixes",
   "datasets": [
     "BigVul",
     {

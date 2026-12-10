@@ -1,7 +1,7 @@
 """
 make_rq1_figures.py
 -------------------
-Figures for RQ1 (SANER revision), drawn only from result files and recomputed
+Figures for RQ1, drawn only from result files and recomputed
 reading orders:
 
   figures/fig_region_map.pdf   coverage vs. region size for every region we

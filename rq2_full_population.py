@@ -1,7 +1,7 @@
 """
 rq2_full_population.py
 ----------------------
-SANER revision: repeat RQ2 (fix-signature discrimination) on EVERY qualifying
+repeat RQ2 (fix-signature discrimination) on EVERY qualifying
 CVE pair of the full 33,050-row BigVul test split, using the unchanged
 augmented_study.run_rq2 (same features, same srcSlice coarse arm, same 70/30
 held-out dual-signature protocol, same statistics). Only the pair cap and the

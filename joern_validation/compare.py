@@ -1,7 +1,7 @@
 """
 joern_validation/compare.py
 ---------------------------
-SANER revision: validate the tree-sitter backward slicer against a Joern
+validate the tree-sitter backward slicer against a Joern
 reference slice (backward_slice.sc: same sink categories, Joern's
 flow-sensitive reaching definitions + control dependences).
 

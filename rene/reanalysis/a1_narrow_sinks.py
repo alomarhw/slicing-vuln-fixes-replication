@@ -1,6 +1,6 @@
 """A1-A3 of REANALYSIS_PLAN.md: compare the slice with the variable-mention region and the sink window under each
 sink set, using cluster-bootstrap CIs and equivalence tests. The workspace code is imported unchanged, and the output
-goes to Docs/saner2027_8839e/reanalysis/out/.
+goes to out/ next to this script.
 Usage: python3 a1_narrow_sinks.py [main|full]"""
 import os, sys, json
 import numpy as np

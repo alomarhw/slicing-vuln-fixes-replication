@@ -1,7 +1,7 @@
 """
 rq1_inspection_effort.py
 ------------------------
-SANER revision: practical value of the slice as an INSPECTION ORDER.
+practical value of the slice as an INSPECTION ORDER.
 
 An auditor handed a vulnerable function reads lines in some order. We compare
   top-down          : read the function from the first line (no tool),

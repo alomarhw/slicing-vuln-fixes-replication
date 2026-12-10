@@ -1,7 +1,7 @@
 """
 rq1_slice_direction.py
 ----------------------
-SANER revision: does slice DIRECTION matter for fix localization?
+does slice DIRECTION matter for fix localization?
 
 The main study slices BACKWARD from sinks (the SySeVR convention: which
 statements can influence a potentially unsafe operation). This script adds

@@ -1,7 +1,7 @@
 """
 rq3_codebert_repeated.py
 ------------------------
-SANER revision: put the frozen-CodeBERT probe under the SAME protocol as the
+put the frozen-CodeBERT probe under the SAME protocol as the
 TF-IDF representations in RQ3 (same 2,500 functions, same 30 x 5 repeated
 stratified splits, same balanced logistic regression with a 0.5 threshold), so
 its comparison with the srcML representations is paired and can be tested with

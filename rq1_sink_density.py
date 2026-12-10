@@ -1,7 +1,7 @@
 """
 rq1_sink_density.py
 -------------------
-SANER revision: does sink density explain why the backward slice and the
+does sink density explain why the backward slice and the
 variable-mention region behave alike?
 
 Per deletion pair: sink density = share of statements that match the sink

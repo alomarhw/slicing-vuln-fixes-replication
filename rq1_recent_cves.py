@@ -1,7 +1,7 @@
 """
 rq1_recent_cves.py
 ------------------
-SANER revision: out-of-sample check on CVE fixes made AFTER BigVul's
+out-of-sample check on CVE fixes made AFTER BigVul's
 collection period, in current C projects.
 
 For each repository given on the command line, every non-merge commit since

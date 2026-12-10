@@ -1,7 +1,7 @@
 """
 joern_validation_rq3/rq3_joern_scope.py
 ---------------------------------------
-SANER revision: repeat the RQ3 scope comparison with Joern's reference slices.
+repeat the RQ3 scope comparison with Joern's reference slices.
 
 For the RQ3 detection functions that Joern's C frontend parses (backward_slice.sc
 over src/d*.c), phi is computed over three scopes on the SAME functions:

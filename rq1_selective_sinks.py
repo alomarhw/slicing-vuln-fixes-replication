@@ -1,7 +1,7 @@
 """
 rq1_selective_sinks.py
 ----------------------
-SANER revision follow-up to rq1_baselines.py.
+Follow-up to rq1_baselines.py.
 
   1. Selective-sink sensitivity analysis. The paper's slicer treats ANY call
      expression (plus subscripts, dereferences, -> fields and pointer

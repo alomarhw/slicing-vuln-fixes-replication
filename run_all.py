@@ -2,9 +2,8 @@
 """
 run_all.py
 ----------
-Single entrypoint that reproduces every experiment and figure in the paper
-("Scope Is Not Content: An Empirical Study of Program Slicing on Real
-Vulnerability Fixes"), in the correct order, on the correct data.
+Single entrypoint that reproduces every experiment and figure of the earlier version of the study, in the
+correct order, on the correct data. The RENE analyses are rerun by rene/run_rene.py.
 
 
 TWO PYTHON ENVIRONMENTS are required (see requirements.txt vs

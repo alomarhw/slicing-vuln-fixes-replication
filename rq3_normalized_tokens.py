@@ -1,7 +1,7 @@
 """
 rq3_normalized_tokens.py
 ------------------------
-SANER revision: separate "abstract structural features" from "smaller
+separate "abstract structural features" from "smaller
 vocabulary". Adds SySeVR-style normalized-token conditions to RQ3: in the
 slice (and whole-function) text, user-defined variable names become VAR1,
 VAR2, ... and user-defined function names FUN1, FUN2, ... in order of first

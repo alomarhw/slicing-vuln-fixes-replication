@@ -1,7 +1,7 @@
 """
 rq1_full_population.py
 ----------------------
-SANER revision: representativeness check for the RQ1 sample.
+representativeness check for the RQ1 sample.
 
 The main study takes the first 400 qualifying CVE pairs (dataset order) from
 the first 20,000 rows of the BigVul test split. This script re-runs the

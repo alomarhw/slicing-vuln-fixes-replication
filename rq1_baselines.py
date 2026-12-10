@@ -1,7 +1,7 @@
 """
 rq1_baselines.py
 -----------------
-RQ1 extension (SANER revision, Phase B1 of Docs/paper_revision_brief.md):
+RQ1 extension:
 
   1. Five size-/RSR-matched baselines for the sink-criterion backward slice
      (random-lines, random-contiguous-window, sink-window +/-k,
