@@ -70,7 +70,7 @@ def main():
     lv = json.load(open(os.path.join(ROOT, "rene", "linevul", "out", "linevul_scores.json")))
     recent = [row(r["func_before"], set(r["dels"]), l["order_linevul"]) for r, l in zip(rec, lv)]
     pops = [(f"(a) BigVul test split, {len(full)} fixes", full, False),
-            (f"(b) Fixes since 2020, {len(recent)} fixes", recent, True)]
+            (f"(b) Post-2020 fixes, {len(recent)} fixes", recent, True)]
     fig, axes = plt.subplots(1, 2, figsize=(7.1, 2.0), sharey=True)
     data = {"ks": KS}
     for ax, (title, rows, with_lv) in zip(axes, pops):

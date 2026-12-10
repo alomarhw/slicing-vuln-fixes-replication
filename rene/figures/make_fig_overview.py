@@ -1,5 +1,5 @@
 """RENE Fig. 1 (v2, 2026-12-09, replaces the coverage-vs-RSR scatter): one row per region, every region cut to the slice's size, x = share of the fix's deleted
-lines it covers. Filled = BigVul test split (714), hollow = fixes since 2020 (368). The gap to the slice, with its
+lines it covers. Filled = BigVul test split (714), hollow = post-2020 fixes (368). The gap to the slice, with its
 95% CI (cluster bootstrap by CVE), is printed at the right. Values come from a6_table1_matched.json only.
 Usage: python3 make_fig_overview.py  ->  paper/figures/fig_overview.pdf"""
 import os, json
@@ -31,7 +31,7 @@ def main():
         ax.plot([a, b], [y, y], color=c, lw=1.2, alpha=0.45, zorder=2)
         ax.scatter(a, y, s=34, color=c, zorder=3, label="BigVul test split (714)" if i == 0 else None)
         ax.scatter(b, y, s=34, facecolors="white", edgecolors=c, linewidths=1.1, zorder=3,
-                   label="Fixed since 2020 (368)" if i == 0 else None)
+                   label="Post-2020 fixes (368)" if i == 0 else None)
         if k != "slice":
             d, (lo, hi) = full[k]["diff"], full[k]["ci95_cve"]
             ax.text(1.0, y, f"{d:+.2f} [{lo:+.2f}, {hi:+.2f}]".replace("-", "\u2212"), transform=ax.get_yaxis_transform(),

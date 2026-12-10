@@ -8,7 +8,7 @@ For every function definition in the given .c/.h files (directories are
 searched recursively), emits one JSON line with:
   file, function, start_line, n_lines,
   sinks        source lines of sink statements (calls, subscripts, derefs, ->,
-               pointer arithmetic),
+               arithmetic or shift on an identifier),
   slice        source lines of the intraprocedural backward slice from all sinks,
   order        suggested reading order: slice lines by distance to the nearest
                sink, then the remaining lines (the ordering evaluated in the paper),

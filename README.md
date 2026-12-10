@@ -97,7 +97,7 @@ srcSlice build reproduce the shipped outputs (`tools/README.md` gives the detail
 | Table VII, both columns; text "0.05 to 0.07", "between -0.04 and +0.02", "at most about 0.03", "up to 0.045"; abstract/callout 0.03 | `rene/reanalysis/a2_rq3_equivalence.py` (reads `augmented_results.json`, `rq3_grouped_cv.json`, `rq3_normalized_tokens.json`) | `rene/reanalysis/out/a2_rq3_summary.json` (`"random folds"` / `"CVE-grouped folds"` -> `phi slice vs plain slice`, `phi whole vs whole text`, `phi slice vs normalized slice text`, `phi slice vs phi var-mention (scope)`, `phi whole vs phi slice (scope)`, `plain slice vs whole text` -> `{mean_diff,ci95}`); 0.067 / 0.053 from `rq3_normalized_tokens.json` (`tests.*_NORM_vs_*_TEXT.mean_diff`) |
 | Text: abstracted reps differ by at most 0.014 | `augmented_study.py`, `rq3_normalized_tokens.py` | max-min of `AUG_*`, `*_NORM` f1 = 0.41936 - 0.40514 |
 | Text: p_Holm = 0.011 | `augmented_study.py` | `augmented_results.json` (`rq3_aug.statistics.aug_slice_vs_slice_text.nb_p_holm` = 0.01134) |
-| Project-grouped folds "same picture" | `rq3_grouped_cv.py project` | `results/rq3_grouped_cv_project.json` (`rq3_grouped.representations`, `.statistics`) |
+| Project-grouped folds: same direction, wider bounds (about 0.07; slice benefit below about 0.04) | `rq3_grouped_cv.py project`, then `rene/reanalysis/a2_rq3_equivalence.py` | `results/rq3_grouped_cv_project.json`; `rene/reanalysis/out/a2_rq3_summary.json` (`"project-grouped folds"`) |
 | 1,377 Joern-parsed functions, all p > 0.64 | `joern_validation_rq3/rq3_joern_scope.py` | `results/rq3_joern_scope.json` (`n_functions`, `tests.*.nb_p`) |
 
 ### Motivating example, implications, threats
@@ -209,7 +209,7 @@ CodeBERT is by far the slowest step and needs a GPU (we used the Metal backend).
 
 `slice_audit.py PATH... [--features] [--show N] [--out report.jsonl]` emits, for every function
 of a C code base, its sink lines, backward slice, sink-proximity reading order, and optionally the
-abstract srcML features over the slice (about 300 functions/s without features on the machine above).
+abstract srcML features over the slice (about 330 functions/s without features on the machine above, `rene/slice_audit/audit_tcpdump.py`).
 
 ### Core modules
 

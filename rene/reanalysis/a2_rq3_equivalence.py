@@ -37,7 +37,8 @@ def from_p(mean, p):
 def main():
     res = {}
     for label, path, key in (("random folds", "augmented_results.json", "rq3_aug"),
-                             ("CVE-grouped folds", "rq3_grouped_cv.json", "rq3_grouped")):
+                             ("CVE-grouped folds", "rq3_grouped_cv.json", "rq3_grouped"),
+                             ("project-grouped folds", "rq3_grouped_cv_project.json", "rq3_grouped")):
         R = json.load(open(os.path.join(WS, path)))[key]["representations"]
         f = {k: v["per_fold_f1"] for k, v in R.items()}
         res[label] = {
