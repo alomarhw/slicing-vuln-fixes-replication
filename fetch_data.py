@@ -25,6 +25,7 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 SAMPLE = DATA / "bigvul" / "sample.jsonl"
 FULL = DATA / "bigvul_full" / "test.parquet"
+FULL_JSONL = DATA / "bigvul_full" / "test.jsonl"  # derived from FULL; read by the full-population scripts
 SAMPLE_ROWS = 20000
 SHA256 = {
     SAMPLE: "413ed55516f293c1c52c945ee12be44f0c08be89fa91b9c7b8147f45ec434e17",
@@ -62,6 +63,16 @@ def fetch_full() -> None:
     urllib.request.urlretrieve(FULL_URL, FULL)
 
 
+def derive_full_jsonl() -> None:
+    """Write the full split as JSON lines, one row per line, in the parquet's row and column order."""
+    import math  # noqa: PLC0415
+    import pandas as pd  # noqa: PLC0415
+    with open(FULL_JSONL, "w") as fh:
+        for row in pd.read_parquet(FULL).to_dict("records"):
+            row = {k: (None if isinstance(v, float) and math.isnan(v) else v) for k, v in row.items()}
+            fh.write(json.dumps(row) + "\n")
+
+
 def main() -> int:
     manifest, ok = {}, True
     for path, fetch in ((SAMPLE, fetch_sample), (FULL, fetch_full)):
@@ -86,6 +97,9 @@ def main() -> int:
             print(f"[fetch_data][WARNING] {rel}: fetched file differs from the paper's copy "
                   f"(sha256 {digest[:12]}...); results may differ from the paper.", file=sys.stderr)
         manifest[rel] = {"status": "fetched", "sha256": digest, "matches_paper": digest == SHA256[path]}
+    if ok and not FULL_JSONL.exists():
+        print(f"[fetch_data] {FULL_JSONL.relative_to(HERE)}: deriving from {FULL.name}")
+        derive_full_jsonl()
     DATA.mkdir(exist_ok=True)
     (DATA / "fetch_manifest.json").write_text(json.dumps(manifest, indent=2))
     return 0 if ok else 1

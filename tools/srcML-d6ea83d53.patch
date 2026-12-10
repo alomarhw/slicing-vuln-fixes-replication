@@ -1,0 +1,74 @@
+diff --git a/docker-bake.hcl b/docker-bake.hcl
+index 248661c27..c20fb0556 100644
+--- a/docker-bake.hcl
++++ b/docker-bake.hcl
+@@ -33,7 +33,7 @@
+ #   SRCML_BAKE_SRC="https://github.com/srcML/srcML.git#develop"
+ variable "SRCML_BAKE_SRC" {
+   description = "Location of the source code"
+-  default = "https://github.com/srcML/srcML.git#v1.1.0-beta"
++  default = "https://github.com/srcML/srcML.git#v1.1.0"
+ }
+ 
+ # Override using the environment variable SRCML_BAKE_PRESET_SUFFIX
+diff --git a/src/parser/srcMLOutput.cpp b/src/parser/srcMLOutput.cpp
+index db1828492..c036addfe 100644
+--- a/src/parser/srcMLOutput.cpp
++++ b/src/parser/srcMLOutput.cpp
+@@ -175,6 +175,9 @@ void srcMLOutput::consume(const char* language, const char* revision, const char
+ 
+     Position currentPosition;
+ 
++    // open named elements, for the non-position path (the position path uses startElementStack)
++    std::size_t openElements = 0;
++
+     while (1) {
+         const antlr::RefToken& token = input->nextToken();
+ 
+@@ -183,6 +186,19 @@ void srcMLOutput::consume(const char* language, const char* revision, const char
+             if (token->getType() == antlr::Token::EOF_TYPE)
+                 break;
+ 
++            // the parser can emit an end token with no open element (e.g., sizeof(T __attribute__((x))));
++            // writing it would close the unit and fail the whole archive, so drop it
++            auto search = process.find(token->getType());
++            if (search != process.end() && search->second.name && token->getType() != srcMLParserTokenTypes::SUNIT) {
++                if (isstart(token) && !isempty(token)) {
++                    ++openElements;
++                } else if (isend(token)) {
++                    if (openElements == 0)
++                        continue;
++                    --openElements;
++                }
++            }
++
+             outputToken(token);
+ 
+         } else {
+@@ -229,6 +245,10 @@ void srcMLOutput::consume(const char* language, const char* revision, const char
+             // end token
+             } else if (isend(token)) {
+ 
++                // unmatched end token from the parser: drop it instead of popping an empty stack (segfault)
++                if (startElementStack.empty())
++                    continue;
++
+                 // most recent start token that will match the current end token
+                 auto matchingStartElement = startElementStack.top();
+                 startElementStack.pop();
+diff --git a/src/parser/srcMLParser.g b/src/parser/srcMLParser.g
+index f62c2fc04..a10f829e6 100644
+--- a/src/parser/srcMLParser.g
++++ b/src/parser/srcMLParser.g
+@@ -7694,6 +7694,11 @@ attribute_c[] { CompleteElement element(this); ENTRY_DEBUG } :
+             // start a mode to end at right bracket with expressions inside
+             startNewMode(MODE_TOP | /* MODE_LIST | */ MODE_EXPRESSION | MODE_EXPECT | MODE_END_AT_COMMA);
+ 
++            // the attribute is parsed from inside consume() of the surrounding statement, so an enclosing
++            // open parenthesis, e.g. sizeof(T __attribute__((x))), must not be visible here; otherwise the
++            // attribute's ")" ends modes of the surrounding statement (use-after-free, unmatched end tags)
++            clearMode(MODE_INTERNAL_END_PAREN);
++
+             startElement(SATTRIBUTE);
+         }
+         C_ATTRIBUTE

@@ -1,0 +1,11 @@
+{
+ "measured": "2026-12-10",
+ "source": "https://www.tcpdump.org/release/tcpdump-4.99.7.tar.xz",
+ "sha256": "39675dfa06fb0e99be8da5d4a1784acbaab58ae0870231d956ff7870cb99eec1",
+ "command": "python3 slice_audit.py tcpdump-4.99.7 --out report.jsonl  (system python3 with tree_sitter_c; source only parsed, never built or run)",
+ "machine": "Intel Xeon W-2140B @ 3.20GHz, macOS",
+ "runs": [
+  {"files": 252, "functions": 1244, "lines": 67893, "slice_share": 0.693, "seconds": 3.72, "functions_per_second": 334.5},
+  {"files": 252, "functions": 1244, "lines": 67893, "slice_share": 0.693, "seconds": 3.80, "functions_per_second": 327.4}
+ ]
+}

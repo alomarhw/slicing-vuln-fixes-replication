@@ -1,0 +1,40 @@
+\documentclass[tikz,border=1pt]{standalone}
+% NOTE: figure and table numbers are written into the drawing (Fig. 1, Fig. 4, Tables III-VII). Recheck them if floats are renumbered.
+\usepackage{times}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize, >={Stealth[length=3.5pt]},
+  box/.style={draw, rounded corners=1.5pt, align=center, inner sep=2pt, fill=white, line width=0.5pt, minimum height=7mm},
+  key/.style={box, fill=black!12, line width=0.8pt},
+  truth/.style={box, dashed},
+  ref/.style={font=\scriptsize\itshape, text=black!60},
+  arr/.style={->, line width=0.5pt}, darr/.style={->, dashed, line width=0.5pt}]
+\def\cA{0mm}\def\cB{24mm}\def\cC{54mm}
+\node[box, text width=18mm] (F) at (\cA,0) {Vulnerable\\function};
+\node[box, text width=20mm] (K) at (\cB,0) {Sinks\\[-1pt]{\tiny calls, arrays, pointers,\\[-2pt] arithmetic}};
+\node[key, text width=26mm] (S) at (\cC,0) {Backward slice $S$\\[-1pt]{\tiny $|S|$ lines}};
+\node[box, text width=26mm] (V) at (\cC,-10mm) {VM region, sink window\\[-1pt]{\tiny $|S|$ lines, from the sinks}};
+\node[box, text width=26mm] (N) at (\cC,-20.5mm) {Random lines, random\\[-1pt] window, last lines\\[-1pt]{\tiny $|S|$ lines, no analysis}};
+\node[truth, text width=18mm] (FX) at (\cA,-31mm) {Fixed\\function};
+\node[truth, text width=20mm] (D) at (\cB,-31mm) {Deleted lines $D$\\[-1pt]{\tiny used only for scoring}};
+\node[key, text width=46mm, anchor=north] (C) at ($(\cB,-39mm)!0.5!(\cC,-39mm)$) {Coverage of $D$, slice vs.\ each region\\[-1pt]{\tiny equivalent if the 90\% CI lies within $\pm0.05$}};
+\node[ref, below=0.4mm of C] (Cr) {RQ1a: Fig.~1, Tables III and IV};
+\node[box, fill=black!4, align=left, text width=79mm, anchor=north] (O) at ($(Cr.south)+(-11mm,-2mm)$) {%
+\textbf{Other uses of $S$}\\[0.5pt]
+Reading order, sink distance vs.\ naive orders \hfill{\itshape\color{black!60}RQ1b, Fig.~4}\\
+LLMs shown $S$ vs.\ the whole function or a region \hfill{\itshape\color{black!60}RQ1c, Table V}\\
+Detector on $S$, the whole function, or VM region, by representation \hfill{\itshape\color{black!60}RQ2, Tables VI, VII}};
+\draw[arr] (F) -- (K);
+\draw[arr] (K) -- (S);
+\draw[arr] (K.south) |- (V.west);
+\draw[arr] (F.south) |- (N.west);
+\draw[darr] (FX) -- node[above, font=\tiny]{diff} (D);
+\coordinate (b) at ($(S.east)+(2.5mm,0)$);
+\draw[line width=0.5pt] (S.east) -- (b);
+\draw[line width=0.5pt] (V.east) -- (V.east -| b);
+\draw[line width=0.5pt] (N.east) -- (N.east -| b);
+\draw[arr] (b) |- (C.east);
+\draw[darr] (D.south) -- (D.south |- C.north);
+\end{tikzpicture}
+\end{document}

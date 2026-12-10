@@ -23,3 +23,7 @@ results/*.bak_*
 joern_validation*/cpg.bin
 joern_validation*/workspace/
 joern_validation*/joern_slices.jsonl.tmp
+
+# Pinned tool builds (tools/build_tools.sh) and the LineVul checkpoint (downloaded separately)
+_tools_build/
+linevul_dl/

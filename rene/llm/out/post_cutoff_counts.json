@@ -1,0 +1,209 @@
+{
+ "since": "2026-07-01",
+ "by_repo": {
+  "curl": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "ffmpeg": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "imagemagick": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "libarchive": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "libtiff": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "libxml2": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "openjpeg": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "openssl": {
+   "fix_commits": 58,
+   "pairs": 87,
+   "deletion_pairs": 57,
+   "cves": 24
+  },
+  "php-src": {
+   "fix_commits": 3,
+   "pairs": 194,
+   "deletion_pairs": 138,
+   "cves": 3
+  },
+  "tcpdump": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "FreeRDP": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "ghostpdl": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "gnutls": {
+   "fix_commits": 6,
+   "pairs": 4,
+   "deletion_pairs": 4,
+   "cves": 3
+  },
+  "gpac": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "krb5": {
+   "fix_commits": 16,
+   "pairs": 50,
+   "deletion_pairs": 43,
+   "cves": 14
+  },
+  "libexpat": {
+   "fix_commits": 4,
+   "pairs": 1,
+   "deletion_pairs": 1,
+   "cves": 1
+  },
+  "libgit2": {
+   "fix_commits": 1,
+   "pairs": 1,
+   "deletion_pairs": 1,
+   "cves": 1
+  },
+  "libpcap": {
+   "fix_commits": 8,
+   "pairs": 29,
+   "deletion_pairs": 24,
+   "cves": 5
+  },
+  "libssh": {
+   "fix_commits": 19,
+   "pairs": 44,
+   "deletion_pairs": 36,
+   "cves": 7
+  },
+  "libssh2": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "nginx": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "openvpn": {
+   "fix_commits": 1,
+   "pairs": 2,
+   "deletion_pairs": 2,
+   "cves": 1
+  },
+  "qemu": {
+   "fix_commits": 73,
+   "pairs": 148,
+   "deletion_pairs": 79,
+   "cves": 44
+  },
+  "radare2": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "redis": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "samba": {
+   "fix_commits": 30,
+   "pairs": 43,
+   "deletion_pairs": 15,
+   "cves": 9
+  },
+  "sudo": {
+   "fix_commits": 1,
+   "pairs": 1,
+   "deletion_pairs": 1,
+   "cves": 1
+  },
+  "systemd": {
+   "fix_commits": 2,
+   "pairs": 2,
+   "deletion_pairs": 2,
+   "cves": 1
+  },
+  "valkey": {
+   "fix_commits": 1,
+   "pairs": 1,
+   "deletion_pairs": 1,
+   "cves": 1
+  },
+  "vim": {
+   "fix_commits": 0,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "wireshark": {
+   "fix_commits": 1,
+   "pairs": 0,
+   "deletion_pairs": 0,
+   "cves": 0
+  },
+  "zlib": {
+   "fix_commits": 1,
+   "pairs": 1,
+   "deletion_pairs": 1,
+   "cves": 1
+  },
+  "linux": {
+   "fix_commits": 5997,
+   "pairs": 10435,
+   "deletion_pairs": 7647,
+   "cves": 4348
+  }
+ },
+ "total": {
+  "fix_commits": 6222,
+  "pairs": 11043,
+  "deletion_pairs": 8052,
+  "cves": 4464
+ }
+}

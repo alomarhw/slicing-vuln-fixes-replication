@@ -1,0 +1,27 @@
+{
+ "n": 2500,
+ "positives": 500,
+ "functions": {
+  "items_in_duplicate_groups": 4,
+  "groups": 2,
+  "conflicting_label_groups": []
+ },
+ "slices": {
+  "items_in_duplicate_groups": 24,
+  "groups": 10,
+  "conflicting_label_groups": [
+   {
+    "text": "notImplemented();",
+    "labels": {
+     "1": 1,
+     "0": 2
+    }
+   }
+  ]
+ },
+ "slice_failures": {
+  "slice": 0,
+  "srcml": 0,
+  "srcslice": 0
+ }
+}

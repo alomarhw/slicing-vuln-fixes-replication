@@ -1,0 +1,29 @@
+{
+ "deletion_pairs_after_dedup": 8052,
+ "excluded_over_1000_lines": 30,
+ "after_caps": 403,
+ "no_sink_or_empty_slice": 0,
+ "items": 403,
+ "cves": 315,
+ "commits": 318,
+ "by_repo": {
+  "linux": 200,
+  "qemu": 75,
+  "openssl": 48,
+  "krb5": 25,
+  "samba": 15,
+  "libssh": 13,
+  "libpcap": 9,
+  "php-src": 5,
+  "gnutls": 4,
+  "openvpn": 2,
+  "systemd": 2,
+  "libexpat": 1,
+  "libgit2": 1,
+  "sudo": 1,
+  "valkey": 1,
+  "zlib": 1
+ },
+ "mean_lines": 79.47642679900744,
+ "mean_slice_share": 0.5621555004097204
+}

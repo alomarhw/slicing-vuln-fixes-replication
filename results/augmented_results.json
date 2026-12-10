@@ -5,13 +5,13 @@
   "rq2_aug": {
     "n_pairs": 400,
     "n_skipped": 0,
-    "n_coarse_usable": 316,
+    "n_coarse_usable": 318,
     "test_a": {
       "coarse": {
-        "n": 316,
-        "nonempty": 81,
-        "nonempty_pct": 25.632911392405063,
-        "higher_of_nonempty": 81,
+        "n": 318,
+        "nonempty": 100,
+        "nonempty_pct": 31.446540880503143,
+        "higher_of_nonempty": 100,
         "higher_pct": 100.0
       },
       "aug": {
@@ -37,7 +37,7 @@
       }
     },
     "headline_test_a": {
-      "coarse_pct": 25.632911392405063,
+      "coarse_pct": 31.446540880503143,
       "aug_pct": 53.5,
       "aug_whole_pct": 50.0,
       "aug_varmention_pct": 49.0,
@@ -53,23 +53,23 @@
       "by_cwe": [
         {
           "cwe": "CWE-119",
-          "n_coarse": 55,
+          "n_coarse": 54,
           "n_aug": 74,
-          "coarse_nonempty_pct": 27.272727272727273,
+          "coarse_nonempty_pct": 33.333333333333336,
           "aug_nonempty_pct": 59.45945945945946
         },
         {
           "cwe": "CWE-125",
-          "n_coarse": 22,
+          "n_coarse": 23,
           "n_aug": 28,
-          "coarse_nonempty_pct": 18.181818181818183,
+          "coarse_nonempty_pct": 21.73913043478261,
           "aug_nonempty_pct": 57.142857142857146
         },
         {
           "cwe": "CWE-189",
           "n_coarse": 9,
           "n_aug": 10,
-          "coarse_nonempty_pct": 22.22222222222222,
+          "coarse_nonempty_pct": 44.44444444444444,
           "aug_nonempty_pct": 60.0
         },
         {
@@ -83,21 +83,21 @@
           "cwe": "CWE-20",
           "n_coarse": 40,
           "n_aug": 50,
-          "coarse_nonempty_pct": 30.0,
+          "coarse_nonempty_pct": 37.5,
           "aug_nonempty_pct": 50.0
         },
         {
           "cwe": "CWE-200",
-          "n_coarse": 14,
+          "n_coarse": 15,
           "n_aug": 19,
-          "coarse_nonempty_pct": 7.142857142857143,
+          "coarse_nonempty_pct": 0.0,
           "aug_nonempty_pct": 47.36842105263158
         },
         {
           "cwe": "CWE-264",
           "n_coarse": 24,
           "n_aug": 24,
-          "coarse_nonempty_pct": 25.0,
+          "coarse_nonempty_pct": 41.666666666666664,
           "aug_nonempty_pct": 70.83333333333333
         },
         {
@@ -111,14 +111,14 @@
           "cwe": "CWE-416",
           "n_coarse": 10,
           "n_aug": 12,
-          "coarse_nonempty_pct": 30.0,
+          "coarse_nonempty_pct": 40.0,
           "aug_nonempty_pct": 33.333333333333336
         },
         {
           "cwe": "CWE-476",
           "n_coarse": 7,
           "n_aug": 8,
-          "coarse_nonempty_pct": 14.285714285714286,
+          "coarse_nonempty_pct": 28.571428571428573,
           "aug_nonempty_pct": 37.5
         },
         {
@@ -130,9 +130,9 @@
         },
         {
           "cwe": "unlabeled",
-          "n_coarse": 47,
+          "n_coarse": 48,
           "n_aug": 72,
-          "coarse_nonempty_pct": 14.893617021276595,
+          "coarse_nonempty_pct": 14.583333333333334,
           "aug_nonempty_pct": 45.833333333333336
         }
       ]
@@ -141,29 +141,29 @@
       "coarse": {
         "ruleA_best": {
           "tau": 0.3,
-          "P": 0.4838709677419355,
-          "R": 0.30612244897959184,
-          "F1": 0.375,
+          "P": 0.4827586206896552,
+          "R": 0.2857142857142857,
+          "F1": 0.358974358974359,
           "BA": 0.4897959183673469,
-          "MCC": -0.02194227995205747,
-          "func_after_fp": 32,
-          "tp": 30,
-          "fp": 32,
-          "fn": 68,
-          "tn": 66
+          "MCC": -0.02235509170049479,
+          "func_after_fp": 30,
+          "tp": 28,
+          "fp": 30,
+          "fn": 70,
+          "tn": 68
         },
         "ruleB_best": {
           "tau": 0.3,
-          "P": 0.48333333333333334,
-          "R": 0.29591836734693877,
-          "F1": 0.36708860759493667,
+          "P": 0.48214285714285715,
+          "R": 0.2755102040816326,
+          "F1": 0.3506493506493506,
           "BA": 0.4897959183673469,
-          "MCC": -0.02214037213850238,
-          "func_after_fp": 31,
-          "tp": 29,
-          "fp": 31,
-          "fn": 69,
-          "tn": 67
+          "MCC": -0.02258769757263128,
+          "func_after_fp": 29,
+          "tp": 27,
+          "fp": 29,
+          "fn": 71,
+          "tn": 69
         },
         "ruleB_fixed_tau_0.5": {
           "tau": 0.5,
@@ -181,7 +181,7 @@
         "scored": [
           [
             1,
-            0.07692307692307693,
+            0.14285714285714285,
             0.0
           ],
           [
@@ -211,22 +211,22 @@
           ],
           [
             1,
-            0.1111111111111111,
+            1.0,
             0.0
           ],
           [
             0,
-            0.1111111111111111,
+            1.0,
             0.0
           ],
           [
             1,
-            0.047619047619047616,
+            0.043478260869565216,
             0.0
           ],
           [
             0,
-            0.047619047619047616,
+            0.043478260869565216,
             0.0
           ],
           [
@@ -261,12 +261,12 @@
           ],
           [
             1,
-            0.4,
+            0.42857142857142855,
             0.0
           ],
           [
             0,
-            0.4,
+            0.42857142857142855,
             0.0
           ],
           [
@@ -311,22 +311,22 @@
           ],
           [
             1,
-            0.08333333333333333,
+            1.0,
             0.0
           ],
           [
             0,
-            0.08333333333333333,
+            1.0,
             0.0
           ],
           [
             1,
-            0.5555555555555556,
+            0.7777777777777778,
             0.0
           ],
           [
             0,
-            0.5555555555555556,
+            0.7777777777777778,
             0.0
           ],
           [
@@ -341,12 +341,12 @@
           ],
           [
             1,
-            0.5,
+            0.0,
             0.0
           ],
           [
             0,
-            0.5,
+            0.0,
             0.0
           ],
           [
@@ -371,22 +371,22 @@
           ],
           [
             1,
-            0.25,
+            0.23529411764705882,
             0.3333333333333333
           ],
           [
             0,
-            0.1875,
+            0.17647058823529413,
             0.3333333333333333
           ],
           [
             1,
-            0.5,
+            0.020833333333333332,
             0.0
           ],
           [
             0,
-            0.5,
+            0.020833333333333332,
             0.0
           ],
           [
@@ -411,202 +411,202 @@
           ],
           [
             1,
-            0.1111111111111111,
+            0.09090909090909091,
             0.0
           ],
           [
             0,
-            0.25,
+            0.2222222222222222,
             0.0
           ],
           [
             1,
-            0.06666666666666667,
+            0.05555555555555555,
             0.0
           ],
           [
             0,
-            0.06666666666666667,
+            0.05555555555555555,
             0.0
           ],
           [
             1,
-            0.6666666666666666,
-            0.0
-          ],
-          [
-            0,
-            0.6666666666666666,
-            0.0
-          ],
-          [
-            1,
-            0.5,
-            0.0
-          ],
-          [
-            0,
-            0.5,
-            0.0
-          ],
-          [
-            1,
-            0.25,
-            0.0
-          ],
-          [
-            0,
-            0.3333333333333333,
-            0.0
-          ],
-          [
-            1,
-            0.07142857142857142,
-            0.0
-          ],
-          [
-            0,
-            0.07142857142857142,
-            0.0
-          ],
-          [
-            1,
-            0.0,
-            0.0
-          ],
-          [
-            0,
-            0.0,
-            0.0
-          ],
-          [
-            1,
-            1.0,
-            0.0
-          ],
-          [
-            0,
-            1.0,
-            0.0
-          ],
-          [
-            1,
-            0.5,
-            0.0
-          ],
-          [
-            0,
-            0.5,
-            0.0
-          ],
-          [
-            1,
-            0.16666666666666666,
-            0.0
-          ],
-          [
-            0,
-            0.16666666666666666,
-            0.0
-          ],
-          [
-            1,
-            0.0,
-            0.0
-          ],
-          [
-            0,
-            0.0,
-            0.0
-          ],
-          [
-            1,
-            0.0,
-            0.0
-          ],
-          [
-            0,
-            0.0,
-            0.0
-          ],
-          [
-            1,
-            0.0,
-            0.0
-          ],
-          [
-            0,
-            0.0,
-            0.0
-          ],
-          [
-            1,
-            0.1111111111111111,
-            0.0
-          ],
-          [
-            0,
-            0.3333333333333333,
-            0.0
-          ],
-          [
-            1,
-            0.125,
-            0.0
-          ],
-          [
-            0,
-            0.2,
-            0.0
-          ],
-          [
-            1,
-            0.25,
-            0.0
-          ],
-          [
-            0,
-            0.25,
-            0.0
-          ],
-          [
-            1,
-            0.0,
-            0.0
-          ],
-          [
-            0,
-            0.0,
-            0.0
-          ],
-          [
-            1,
-            0.0,
-            0.0
-          ],
-          [
-            0,
-            0.0,
-            0.0
-          ],
-          [
-            1,
-            0.5142857142857142,
+            0.8235294117647058,
             0.5
           ],
           [
             0,
-            0.5142857142857142,
-            1.0
+            0.8235294117647058,
+            0.5
           ],
           [
             1,
-            0.05,
+            0.25,
             0.0
           ],
           [
             0,
-            0.05,
+            0.3333333333333333,
+            0.0
+          ],
+          [
+            1,
+            0.0625,
+            0.0
+          ],
+          [
+            0,
+            0.0625,
+            0.0
+          ],
+          [
+            1,
+            0.0,
+            0.0
+          ],
+          [
+            0,
+            0.0,
+            0.0
+          ],
+          [
+            1,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            1.0,
+            0.0
+          ],
+          [
+            1,
+            0.5,
+            0.0
+          ],
+          [
+            0,
+            0.5,
+            0.0
+          ],
+          [
+            1,
+            0.14285714285714285,
+            0.0
+          ],
+          [
+            0,
+            0.14285714285714285,
+            0.0
+          ],
+          [
+            1,
+            0.0,
+            0.0
+          ],
+          [
+            0,
+            0.0,
+            0.0
+          ],
+          [
+            1,
+            0.0,
+            0.0
+          ],
+          [
+            0,
+            0.0,
+            0.0
+          ],
+          [
+            1,
+            0.0,
+            0.0
+          ],
+          [
+            0,
+            0.0,
+            0.0
+          ],
+          [
+            1,
+            0.17647058823529413,
+            0.3333333333333333
+          ],
+          [
+            0,
+            0.2857142857142857,
+            0.0
+          ],
+          [
+            1,
+            0.1111111111111111,
+            0.0
+          ],
+          [
+            0,
+            0.15384615384615385,
+            0.0
+          ],
+          [
+            1,
+            0.25,
+            0.0
+          ],
+          [
+            0,
+            0.25,
+            0.0
+          ],
+          [
+            1,
+            0.5,
+            0.0
+          ],
+          [
+            0,
+            0.5,
+            0.0
+          ],
+          [
+            1,
+            0.0,
+            0.0
+          ],
+          [
+            0,
+            0.0,
+            0.0
+          ],
+          [
+            1,
+            0.0,
+            0.0
+          ],
+          [
+            0,
+            0.0,
+            0.0
+          ],
+          [
+            1,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            1.0,
+            0.0
+          ],
+          [
+            1,
+            0.043478260869565216,
+            0.0
+          ],
+          [
+            0,
+            0.043478260869565216,
             0.0
           ],
           [
@@ -636,7 +636,7 @@
           ],
           [
             0,
-            0.2,
+            0.3333333333333333,
             0.0
           ],
           [
@@ -651,22 +651,22 @@
           ],
           [
             1,
-            0.14285714285714285,
+            0.1,
             0.0
           ],
           [
             0,
-            0.14285714285714285,
+            0.1,
             0.0
           ],
           [
             1,
-            0.125,
+            0.25,
             0.0
           ],
           [
             0,
-            0.125,
+            0.25,
             0.0
           ],
           [
@@ -681,6 +681,26 @@
           ],
           [
             1,
+            0.6,
+            0.0
+          ],
+          [
+            0,
+            0.6,
+            0.0
+          ],
+          [
+            1,
+            0.07142857142857142,
+            0.0
+          ],
+          [
+            0,
+            0.07142857142857142,
+            0.0
+          ],
+          [
+            1,
             1.0,
             0.0
           ],
@@ -691,32 +711,12 @@
           ],
           [
             1,
-            0.5,
+            0.034482758620689655,
             0.0
           ],
           [
             0,
-            0.5,
-            0.0
-          ],
-          [
-            1,
-            1.0,
-            0.0
-          ],
-          [
-            0,
-            1.0,
-            0.0
-          ],
-          [
-            1,
-            0.037037037037037035,
-            0.0
-          ],
-          [
-            0,
-            0.037037037037037035,
+            0.034482758620689655,
             0.0
           ],
           [
@@ -751,62 +751,12 @@
           ],
           [
             1,
-            0.16666666666666666,
+            0.14285714285714285,
             0.0
           ],
           [
             0,
-            0.16666666666666666,
-            0.0
-          ],
-          [
-            1,
-            0.3333333333333333,
-            0.0
-          ],
-          [
-            0,
-            0.3333333333333333,
-            0.0
-          ],
-          [
-            1,
-            0.2,
-            0.0
-          ],
-          [
-            0,
-            0.2,
-            0.0
-          ],
-          [
-            1,
-            0.5,
-            0.0
-          ],
-          [
-            0,
-            0.5,
-            0.0
-          ],
-          [
-            1,
-            0.5,
-            0.0
-          ],
-          [
-            0,
-            0.5,
-            0.0
-          ],
-          [
-            1,
-            0.125,
-            0.0
-          ],
-          [
-            0,
-            0.125,
+            0.14285714285714285,
             0.0
           ],
           [
@@ -821,22 +771,12 @@
           ],
           [
             1,
-            0.25,
+            0.2,
             0.0
           ],
           [
             0,
-            0.25,
-            0.0
-          ],
-          [
-            1,
-            0.3333333333333333,
-            0.0
-          ],
-          [
-            0,
-            0.3333333333333333,
+            0.2,
             0.0
           ],
           [
@@ -847,6 +787,66 @@
           [
             0,
             0.5,
+            0.0
+          ],
+          [
+            1,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            1.0,
+            0.0
+          ],
+          [
+            1,
+            0.11764705882352941,
+            0.0
+          ],
+          [
+            0,
+            0.11764705882352941,
+            0.0
+          ],
+          [
+            1,
+            0.21428571428571427,
+            0.0
+          ],
+          [
+            0,
+            0.21428571428571427,
+            0.0
+          ],
+          [
+            1,
+            0.25,
+            0.0
+          ],
+          [
+            0,
+            0.25,
+            0.0
+          ],
+          [
+            1,
+            0.3125,
+            0.0
+          ],
+          [
+            0,
+            0.3125,
+            0.0
+          ],
+          [
+            1,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            1.0,
             0.0
           ],
           [
@@ -891,12 +891,12 @@
           ],
           [
             1,
-            0.5,
+            0.25,
             0.0
           ],
           [
             0,
-            0.5,
+            0.25,
             0.0
           ],
           [
@@ -931,12 +931,12 @@
           ],
           [
             1,
-            0.0,
+            0.07407407407407407,
             0.0
           ],
           [
             0,
-            0.0,
+            0.07407407407407407,
             0.0
           ],
           [
@@ -971,12 +971,12 @@
           ],
           [
             1,
-            0.0,
+            0.5,
             0.0
           ],
           [
             0,
-            0.0,
+            0.5,
             0.0
           ],
           [
@@ -1031,42 +1031,12 @@
           ],
           [
             1,
-            0.01639344262295082,
+            0.2,
             0.0
           ],
           [
             0,
-            0.01639344262295082,
-            0.0
-          ],
-          [
-            1,
-            0.3333333333333333,
-            0.0
-          ],
-          [
-            0,
-            0.3333333333333333,
-            0.0
-          ],
-          [
-            1,
-            0.0,
-            0.0
-          ],
-          [
-            0,
-            0.0,
-            0.0
-          ],
-          [
-            1,
-            0.2222222222222222,
-            0.0
-          ],
-          [
-            0,
-            0.2222222222222222,
+            0.043478260869565216,
             0.0
           ],
           [
@@ -1081,6 +1051,16 @@
           ],
           [
             1,
+            0.0,
+            0.0
+          ],
+          [
+            0,
+            0.0,
+            0.0
+          ],
+          [
+            1,
             0.18181818181818182,
             0.0
           ],
@@ -1091,12 +1071,22 @@
           ],
           [
             1,
-            0.0,
+            0.5,
             0.0
           ],
           [
             0,
-            0.0,
+            0.5,
+            0.0
+          ],
+          [
+            1,
+            0.14285714285714285,
+            0.0
+          ],
+          [
+            0,
+            0.14285714285714285,
             0.0
           ],
           [
@@ -1111,12 +1101,22 @@
           ],
           [
             1,
-            0.020833333333333332,
+            0.0,
             0.0
           ],
           [
             0,
-            0.020833333333333332,
+            0.0,
+            0.0
+          ],
+          [
+            1,
+            0.017543859649122806,
+            0.0
+          ],
+          [
+            0,
+            0.017543859649122806,
             0.0
           ],
           [
@@ -2407,30 +2407,30 @@
     },
     "headline_test_b": {
       "aug_dual_f1": 0.5338645418326693,
-      "coarse_dual_f1": 0.36708860759493667,
+      "coarse_dual_f1": 0.3506493506493506,
       "aug_dual_ba": 0.5125,
       "coarse_dual_ba": 0.4897959183673469,
       "aug_dual_mcc": 0.02510570132922877,
-      "coarse_dual_mcc": -0.02214037213850238,
+      "coarse_dual_mcc": -0.02258769757263128,
       "aug_func_after_fp": 64,
-      "coarse_func_after_fp": 31,
+      "coarse_func_after_fp": 29,
       "aug_generalizes_better": true
     },
     "statistics": {
       "test_a_mcnemar": {
-        "n_discordant": 110,
-        "b01": 98,
+        "n_discordant": 93,
+        "b01": 81,
         "b10": 12,
-        "p_value": 6.156273065927667e-18
+        "p_value": 9.828750211474817e-14
       },
       "test_b_coarse_bootstrap_ci": {
         "n": 196,
         "n_boot": 1000,
         "ci95": [
-          0.2676056338028169,
-          0.45962732919254656
+          0.24675324675324672,
+          0.44171779141104295
         ],
-        "mean": 0.36548853954149074
+        "mean": 0.347907854537456
       },
       "test_b_aug_bootstrap_ci": {
         "n": 240,
@@ -2479,26 +2479,26 @@
         "note": "Dual-rule (Rule B) F1 at a single pre-specified tau=0.5, not each arm's swept-best tau -- bounds test-set-selection optimism."
       },
       "intersection_restricted": {
-        "n_pairs": 316,
-        "coarse_dual_f1_swept": 0.36708860759493667,
-        "aug_dual_f1_swept_same_subset": 0.5663716814159292,
+        "n_pairs": 318,
+        "coarse_dual_f1_swept": 0.3506493506493506,
+        "aug_dual_f1_swept_same_subset": 0.5638766519823789,
         "aug_dual_f1_ci95_same_subset": [
-          0.4837209302325581,
-          0.6351931330472103
+          0.48372093023255813,
+          0.632
         ],
-        "aug_nonempty_pct_same_subset": 52.848101265822784,
-        "aug_whole_nonempty_pct_same_subset": 54.74683544303797,
-        "aug_varmention_nonempty_pct_same_subset": 53.164556962025316,
-        "coarse_nonempty_pct_same_subset": 25.632911392405063,
+        "aug_nonempty_pct_same_subset": 53.144654088050316,
+        "aug_whole_nonempty_pct_same_subset": 55.0314465408805,
+        "aug_varmention_nonempty_pct_same_subset": 53.459119496855344,
+        "coarse_nonempty_pct_same_subset": 31.446540880503143,
         "note": "AUG re-run restricted to exactly the CVE pairs the coarse arm can compute (coarse srcSlice extraction fails on some pairs), instead of AUG's full pool, as a robustness check on the headline comparison. aug_nonempty_pct_same_subset is Test A's non-empty-delta rate for AUG computed on the identical 316-pair subset as coarse_nonempty_pct_same_subset (== the coarse Test A rate), the matched denominator counterpart to the raw 25.6% (n=316) vs 52.8% (n=400) headline comparison. aug_whole_nonempty_pct_same_subset and aug_varmention_nonempty_pct_same_subset are the same matched-subset check for the whole-function-scope and variable-mention-region-scope conditions respectively."
       },
       "negative_control": {
         "n_pairs": 106,
         "aug_slice_nonempty_pct": 60.37735849056604,
         "real_fix_aug_slice_nonempty_pct": 53.5,
-        "n_pairs_coarse_usable": 88,
-        "coarse_nonempty_pct": 26.136363636363637,
-        "aug_slice_nonempty_pct_same_subset": 59.09090909090909,
+        "n_pairs_coarse_usable": 90,
+        "coarse_nonempty_pct": 31.11111111111111,
+        "aug_slice_nonempty_pct_same_subset": 58.888888888888886,
         "note": "AUG-slice's non-empty-delta rate on the pairs whose diff has an EMPTY deleted-line set (pure addition/refactor, a near-negative-class for whether the fix changed the vulnerable region at all), vs. the same rate on real fixes (real_fix_aug_slice_nonempty_pct, == the aug headline). This is the actual control against vocabulary-size inflation of the discrimination-rate metric -- matching denominators (as above) controls sample composition, not vocabulary cardinality; a high rate here would mean the metric is picking up srcML's larger feature vocabulary rather than a genuine fix signal. coarse_nonempty_pct is the SAME negative control run on the coarse arm, restricted to the coarse-usable subset of these pairs (n_pairs_coarse_usable), with aug_slice_nonempty_pct_same_subset as AUG-slice's rate on that identical subset -- this tests whether the comparative coarse-vs-augmented gap on real fixes is itself a vocabulary-size artifact (both arms inflated similarly) or whether coarse is comparatively immune (only augmented is inflated)."
       }
     }
@@ -4165,11 +4165,11 @@
         "wilcoxon_stat": 5182.0,
         "wilcoxon_p": 0.3673049592274765,
         "nb_stat": 0.1240163255252719,
-        "nb_p": 0.9014694927090605,
+        "nb_p": 0.9014694927090607,
         "nb_df": 149,
         "cliffs_delta": 0.03395555555555556,
         "wilcoxon_p_holm": 0.3673049592274765,
-        "nb_p_holm": 0.9014694927090605
+        "nb_p_holm": 0.9014694927090607
       },
       "note": "Repeated stratified 5-fold CV, 30 repeats (150 total paired train/test splits per representation, seed=1337) for the five lightweight TF-IDF/logistic-regression representations (WHOLE_TEXT, SLICE_TEXT, AUG_WHOLE, AUG_SLICE, AUG_VARMENTION). PRIMARY inferential test: Nadeau-Bengio (2003) corrected resampled paired t-test (nb_stat/nb_p), which inflates the naive paired-t variance by the test/train size ratio (1/(k-1) for k-fold CV) to account for the non-independence of splits drawn from the same repeated-CV design -- the raw Wilcoxon signed-rank test (wilcoxon_stat/wilcoxon_p) is retained only as a secondary, non-primary reference and is known to overstate significance under this dependence structure. Cliff's delta is the reported effect size; 95% CI on the mean F1 difference via normal approximation. nb_p_holm is the Holm-Bonferroni-corrected p-value (primary) across all 5 pairwise comparisons reported here (the 4 original comparisons plus aug_slice_vs_aug_varmention, the pivotal test of whether the backward slice's scope beats a simpler variable-mention-region heuristic once both get the same srcML augmentation); wilcoxon_p_holm is kept for reference only. GNN/CodeBERT/fusion baselines are unaffected (separate scripts, single 5-fold CV each, reported without this correction)."
     },
@@ -4188,6 +4188,6 @@
   "tool_failures": {
     "slice": 0,
     "srcml": 12,
-    "srcslice": 144
+    "srcslice": 139
   }
 }

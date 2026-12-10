@@ -1,0 +1,22 @@
+{
+ "sonnet": {
+  "linux": {
+   "n": 200,
+   "top5_slice_minus_whole": -0.005
+  },
+  "other": {
+   "n": 203,
+   "top5_slice_minus_whole": 0.019704433497536946
+  }
+ },
+ "haiku": {
+  "linux": {
+   "n": 200,
+   "top5_slice_minus_whole": -0.01
+  },
+  "other": {
+   "n": 203,
+   "top5_slice_minus_whole": -0.0049261083743842365
+  }
+ }
+}
